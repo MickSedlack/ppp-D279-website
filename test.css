@@ -8,14 +8,23 @@ Dim Gray - #676767
 Silver - #BDBDBD
 
 */
-*{
+.body{
 	font-family: Trebuchet MS, Lucida grande, Lucida Sans unicode;
 	font-style: normal; 
 	font-weight: 700
+	background-color:#FF0000;
+}
+
+.homepage{
+	text-align:center;
+	margin-left:100px;
+	margin-right:100px;
+	
 }
 
 .bar{
 	background: #676767;
+
 	text-align: center;
 	display: flex;
 	justify-content: center;
@@ -82,7 +91,13 @@ Silver - #BDBDBD
 	background: pink;
 }
 
-.form{
-display: block;
-float: right;
+
+.bar input[type=text] {
+  padding: 6px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: none;
+  font-size: 18px;
+  background: white;
 }
+
