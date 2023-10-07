@@ -1,0 +1,88 @@
+/*
+Primary colors:
+Midnight Blue - #003B6D
+Blue Sky- #6699CC
+
+Secondary colors:
+Dim Gray - #676767
+Silver - #BDBDBD
+
+*/
+*{
+	font-family: Trebuchet MS, Lucida grande, Lucida Sans unicode;
+	font-style: normal; 
+	font-weight: 700
+}
+
+.bar{
+	background: #676767;
+	text-align: center;
+	display: flex;
+	justify-content: center;
+}
+
+.barline{
+	text-align: center;
+	background: #676767;
+	list-style: none;
+	padding: 10px;
+	height:38px;
+	margin: 0;
+}
+
+.barline li{
+	margin: 0;
+	margin-right: 150px;
+	float: left;
+	display: block;
+}
+
+/* for each item within navbar*/
+.barline li a{
+	padding:10px;
+	display: block;
+	background: #bdbdbd;
+	color: red;
+	margin: 0;
+	
+}
+
+.barline li a:hover{
+	background: green;
+	margin: 0;
+}
+.barline ul{
+	/*hides submenu*/
+	display: none;
+	position: absolute;
+}
+
+
+.barline ul li{
+	/*sublist items*/
+	margin: 0;
+	float: none;	
+}
+
+.barline li:hover ul{
+	/*shows submenu*/
+	display:block;
+	/*reduces size of submenu*/
+	padding: 0;
+	background: #bdbdbd;
+}
+
+/*??*/
+.barline li:hover ul li:hover{
+
+}
+
+/*sublist items*/
+.barline li li a:hover{
+	background: pink;
+}
+
+.form{
+display: block;
+float: right;
+}
