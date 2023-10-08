@@ -9,7 +9,7 @@
 	<body>
 		<nav class="bar">
 			<ul class="barline">
-				<li><button onclick="myFunction()"> Pexpert Contact</button></li>
+				<li><button onclick="myFunction()" id="btn_contact_1"> Pexpert Contact</button></li>
 				<!-- onclick="document.getElementById('contact').style.display='block'"-->
 				<li>
 					<a href="#">Pet Care</a>
@@ -54,6 +54,7 @@
 			<p>
 			We are also happy to help you navigate the adoption process! We will guide you through each step in the process from determining which type of pet is best suited for your family and home environment, to completing the necessary paperwork, to bringing your new loved one home. Please fill out our contact form to request a consultation. We will contact you within 48 hours to schedule a consultation. All fields are required.
 			</p>
+			<button onclick="myFunction()" id="btn_contact_2">Pexpert Contact Form</button>
 		</div>
 		<dialog class="modal" id="contact">
 			<div  class = "popup"  >
@@ -84,20 +85,38 @@
 							<input type="text" placeholder="..." name="uname">
 						</li>
 						<li>
-							<button type="button" onclick="DialogFunc()"  class="cancelbtn">Cancel</button>
-							<button type="button" onclick="DialogFunc()"  class="cancelbtn">Submit</button>
+							<button type="button" onclick="DialogFunc()" id="btn_contact"  class="cancelbtn" id="btn_contact_3">Cancel</button>
+							<button type="button" onclick="DialogFunc()"  class="cancelbtn" id="btn_contact_3">Submit</button>
 						</li>
 					</ul>
 				</form>
 			</div>
 		</dialog>
 		<script>
+			const element = document.getElementById("contact");
+			const button = [document.getElementById("btn_contact_1"), document.getElementById("btn_contact_2"), document.getElementById("btn_contact_3")];
+
+			/*
+			closing the dialog when clicked outside
+			window.onclick = function(event) {
+				console.log('A CLICK!!!');
+				for x in button{
+					if (event.target == button[x]){
+					element.open = !element.open;
+					}
+				}
+
+				else if (element.open == true){
+					element.open = !element.open;
+				}
+			}
+			*/
 			function myFunction() {
-			  const element = document.getElementById("contact");
+			  console.log('OPEN SESAME!!!');
 			  element.open = true;
 			}
 			function DialogFunc() {
-			  const element = document.getElementById("contact");
+			  console.log('KUR SUB!!!');
 			  element.open = false;
 			}
 		</script>
