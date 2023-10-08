@@ -8,26 +8,42 @@ Dim Gray - #676767
 Silver - #BDBDBD
 
 */
-.body{
+*{
+	background-color: #BDBDBD;
 	font-family: Trebuchet MS, Lucida grande, Lucida Sans unicode;
 	font-style: normal; 
-	font-weight: 700
-	background-color:#FF0000;
-}
-
-.homepage{
-	text-align:center;
-	margin-left:100px;
-	margin-right:100px;
+	font-weight: 200
 	
 }
 
-.bar{
-	background: #676767;
 
+nav{
+	background: #676767;
 	text-align: center;
 	display: flex;
 	justify-content: center;
+}
+
+nav input[type=text] {
+  padding: 6px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+  border: none;
+  font-size: 18px;
+  background: white;
+}
+
+button {
+  background-color: #bdbdbd;
+  color: #003b6d;
+  padding: 12px 18px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover {
+background: green;
 }
 
 .barline{
@@ -51,7 +67,7 @@ Silver - #BDBDBD
 	padding:10px;
 	display: block;
 	background: #bdbdbd;
-	color: red;
+	color: 003b6d;
 	margin: 0;
 	
 }
@@ -91,13 +107,49 @@ Silver - #BDBDBD
 	background: pink;
 }
 
-
-.bar input[type=text] {
-  padding: 6px;
-  margin-top: 10px;
-  margin-bottom: 10px;
-  border: none;
-  font-size: 18px;
-  background: white;
+.homepage{
+	text-align:center;
+	margin-left:100px;
+	margin-right:100px;
+	
 }
 
+.logo{
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	height: 200px;
+}
+.logo h1{
+	margin-right:100px;
+	
+}
+
+.logo img {
+	width:170px;
+	height:170px;
+}
+
+.modal {
+	justify-content: center;
+	text-align:center;
+	left: 0;
+	top: 0;
+	margin-top: 15%;
+	width: 30%; /* partial width */
+	height: 30%; /* partial height */
+	overflow: auto; /* Enable scroll if needed */
+  
+}
+.modal button{
+	width: 100px;
+	height: 75px;
+}
+
+.container{
+	margin-left: 20%;
+	list-style: none;
+	text-align:center;
+	justify-content: center;
+	float: left;
+}
