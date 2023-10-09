@@ -11,9 +11,11 @@ Silver - #BDBDBD
 *{
 	background-color: #BDBDBD;
 	font-family: Trebuchet MS, Lucida grande, Lucida Sans unicode;
-	font-style: normal; 
 	font-weight: 200
 	
+}
+em {
+  font-style: italic;
 }
 /*Nav bar start*/
 /*Non list items first*/
