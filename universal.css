@@ -54,7 +54,7 @@ color: #BDBDBD;
 	background: #676767;
 	list-style: none;
 	padding: 10px;
-	height: 42px;
+	height: 5%;
 	margin: 0;
 }
 
@@ -64,6 +64,7 @@ color: #BDBDBD;
 	float: left;
 	display: block;
 	border:2px solid #003B6D;
+	color: #003b6d;
 }
 
 /* for each item within navbar*/
@@ -111,9 +112,8 @@ color: #BDBDBD;
 
 /*sublist items*/
 .barline li li a:hover{
-	
 	background: #003B6D;
-color: #BDBDBD;
+	color: #BDBDBD;
 }
 
 .homepage{
@@ -137,8 +137,8 @@ color: #BDBDBD;
 
 .homepage button{
 	justify-content: left;
-	width: 120px;
-	height: 75px;
+	width: 150px;
+	height: 60px;
 	margin-left:30%;
 	margin-right:30%;
 	border:3px solid #003B6D;
@@ -167,7 +167,7 @@ color: #BDBDBD;
 	left: 0;
 	top: 0;
 	margin-top: 15%;
-	width: 30%; /* partial width */
+	width: 18%; /* partial width */
 	height: 30%; /* partial height */
 	overflow: auto; /* Enable scroll if needed */
 	border:3px solid #003B6D;
@@ -183,4 +183,7 @@ color: #BDBDBD;
 	list-style: none;
 	text-align:center;
 	justify-content: center;
+}
+.container li{
+	margin:1%;
 }

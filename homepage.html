@@ -4,24 +4,23 @@
 		<meta http-equiv="content-type" content="text/html; charset=UTF-8">
 		<meta name="viewport" content="width=device-width, initial-scale=1">
 		<title>test</title>
-		<link rel="stylesheet" href="test.css">
+		<link rel="stylesheet" href="universal.css">
 	</head>
 	<body>
 		<nav class="bar">
 			<ul class="barline">
 				<li><button onclick="myFunction()" id="btn_contact_1"> Pexpert Contact</button></li>
-				<!-- onclick="document.getElementById('contact').style.display='block'"-->
 				<li>
-					<a href="#">Pet Care</a>
+					<a>Pet Care</a>
 					<ul>
-						<li><a href="#">Dog Care</a></li>
-						<li><a href="#">Cat Care</a></li>
-						<li><a href="#">Fish Care</a></li>
-						<li><a href="#">FAQ</a></li>
+						<li><a href="dogcare.html">Dog Care</a></li>
+						<li><a href="catcare.html">Cat Care</a></li>
+						<li><a href="fishcare.html">Fish Care</a></li>
+						<li><a href="homepage.html">Home</a></li>
 					</ul>
 				</li>
 				<li>
-					<a href="#">Friendly Organizations</a>
+					<a>Friendly Organizations</a>
 					<ul>
 						<li><a href="https://theshelterpetproject.org/">Adoption Resources</a></li>
 						<li><a href="https://www.aspca.org/">ASPCA</a></li>
@@ -58,7 +57,7 @@
 			<button onclick="myFunction()" id="btn_contact_2">Pexpert Contact Form</button>
 		</div>
 		<dialog class="modal" id="contact">
-			<div  class = "popup"  >
+			<div class = "popup"  >
 				<form>
 					<ul class="container">
 						<li>
@@ -89,23 +88,6 @@
 		</dialog>
 		<script>
 			const element = document.getElementById("contact");
-			const button = [document.getElementById("btn_contact_1"), document.getElementById("btn_contact_2"), document.getElementById("btn_contact_3")];
-
-			/*
-			closing the dialog when clicked outside
-			window.onclick = function(event) {
-				console.log('A CLICK!!!');
-				for x in button{
-					if (event.target == button[x]){
-					element.open = !element.open;
-					}
-				}
-
-				else if (element.open == true){
-					element.open = !element.open;
-				}
-			}
-			*/
 			function myFunction() {
 			  console.log('OPEN SESAME!!!');
 			  element.open = true;
