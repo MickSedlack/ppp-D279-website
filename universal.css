@@ -17,6 +17,21 @@ Silver - #BDBDBD
 em {
   font-style: italic;
 }
+
+
+footer{
+	justify-content:left;
+	margin-left:18%;
+	margin-right:18%;
+}
+
+footer p{
+	color:#003B6D;
+}
+
+footer p a{
+	color:#003B6D;
+}
 /*Nav bar start*/
 /*Non list items first*/
 nav{
@@ -99,6 +114,16 @@ color: #BDBDBD;
 	
 }
 
+.breadcrumb{
+	float:left;
+	color: #003B6D;
+	
+}
+.breadcrumb a{
+	color: #003B6D;
+	
+}
+
 .barline li:hover ul{
 	/*shows submenu*/
 	display:block;
@@ -106,10 +131,6 @@ color: #BDBDBD;
 	padding: 0;
 	background: #bdbdbd;
 	
-}
-
-/*??*/
-.barline li:hover ul li:hover{
 }
 
 /*sublist items*/
