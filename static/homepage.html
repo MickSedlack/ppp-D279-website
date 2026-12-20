@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Paradigm Pet Professionals </title>
+		<link rel="stylesheet" href="universal.css">
+	</head>
+	<body>
+		<nav class="bar">
+			<ul class="barline">
+				<li>
+					<a>Pet Care</a>
+					<ul>
+						<li><a href="dogcare.html">Dog Care</a></li>
+						<li><a href="catcare.html">Cat Care</a></li>
+						<li><a href="fishcare.html">Fish Care</a></li>
+					</ul>
+				</li>
+				<li>
+					<a>Friendly Organizations</a>
+					<ul>
+						<li><a href="https://theshelterpetproject.org/">Adoption Resources</a></li>
+						<li><a href="https://www.aspca.org/">ASPCA</a></li>
+						<li><a href="https://www.sterlingshelter.org/humane-society/koi-fish-rescue/">Fish Rescue</a></li>
+						<li><a href="https://savethesnakes.org/snakerescuecall/">Snake Rescue</a></li>
+						<li><a href="https://ftlob.rescuegroups.org/">Bird Rescue</a></li>
+					</ul>
+				</li>
+				<li><button onclick="OpenDialog()" > Pexpert Contact</button></li>
+			</ul>
+			<input type="text" placeholder="Search..">
+		</nav>
+		
+		<div class="homepage">
+			<p class="breadcrumb"> [Homepage]</p>
+			<div class="logo">
+				<h1>Paradigm Pet Professionals</h1>
+				<img src="images/Picture1.png" alt="Paradigm Pet Professionals Logo" > 
+			</div>
+			<p>Pets are nature's gift to humanity. It has been scientifically proven that opening our homes and hearts to a pet increases our longevity and improves our overall quality of life as well as the lives of our pets. At Pet Paradigm Professionals, our mission is to offer resources to help you care for your furry, scaly, feathery, and slimy loved ones. Our pet experts—or “Pexperts”—have been working with pet owners and professionals alike for the past twelve years. They offer one-on-one consultations with current and prospective pet owners as well as group presentations designed for veterinary, pet shelter, and pet breeding professionals.
+			</p>
+			<p>Looking for basic pet care advice for the most common type of pets? Need additional help determining which type of pet is right for you and your family? We will work with you and provide tailored evidence-based pet care to ensure lifelong health and wellness of your new companion. 
+			</p>
+			<p>Looking for your new best friend? The following organizations can help you find and adopt the perfect companion:
+			</p>
+			<ul>
+				<li><a href="https://theshelterpetproject.org/">Adoption Resources</a></li>
+				<li><a href="https://www.aspca.org/">ASPCA</a></li>
+				<li><a href="https://www.sterlingshelter.org/humane-society/koi-fish-rescue/">Fish Rescue</a></li>
+				<li><a href="https://savethesnakes.org/snakerescuecall/">Snake Rescue</a></li>
+				<li><a href="https://ftlob.rescuegroups.org/">Bird Rescue</a></li>
+			</ul>
+			<h4>We are also happy to help you navigate the adoption process! We will guide you through each step in the process from determining which type of pet is best suited for your family and home environment, to completing the necessary paperwork, to bringing your new loved one home. Please fill out our contact form to request a consultation. We will contact you within 48 hours to schedule a consultation. All fields are required.
+			</h4>
+			<button onclick="OpenDialog()" >Pexpert Contact Form</button>
+			<img style="margin-top: 4%; width:40%; height:40%; justify-content: center;" src="images/picture3.jpg" alt="Five people sitting at a table within a conference room, while another presents."> 
+			<img style="width:40%; height:40%; justify-content: center;" src="images/picture4.jpg" alt="Two people sitting at a park bench, looking at a tablet while partially out of frame."> 
+		</div>
+		<dialog class="modal" id="contact">
+			<div class = "popup"  >
+				<form id="pexpertForm" onsubmit="PostFormContact(event)">
+					<ul class="container">
+						<li>
+							<input type="text" placeholder="Your Name" name="owner_name" required>
+						</li>
+						<li>
+							<input type="text" placeholder="Phone Number" name="phone" required>
+						</li>
+						<li>
+							<input type="text" placeholder="Email Address" name="email" required>
+						</li>
+						<li>
+							<input type="text" placeholder="Time Zone" name="time_zone" required>
+						</li>
+						<li>
+							<input type="text" placeholder="Pet's Name" name="pet_name">
+						</li>
+						<li>
+							<input type="text" placeholder="Type of Pet" name="pet_type">
+						</li>
+						<li>
+							<input type="text" placeholder="Age of Pet" name="pet_age">
+						</li>
+						<li>
+							<button type="button" onclick="CloseDialog()" class="cancelbtn" id="cancelbtn" >Cancel</button>
+							<button type="submit" class="submitbtn" id="submitbtn" >Submit</button>
+						</li>
+					</ul>
+				</form>
+			</div>
+		</dialog>
+		<dialog class="modal" id="confirm">
+			<div class = "ok"  >
+				<p> Request was submitted successfully!! </p>
+				<button type="button" onclick="CloseOK()"  class="confirmbtn" >OK</button>
+			</div>
+		</dialog>
+		<footer>
+		<p>
+		SiteMap -- <a href="homepage.html">Home</a> - <a href="dogcare.html">Dog Care</a> - <a href="catcare.html">Cat Care</a> - <a href="fishcare.html">Fish Care</a>
+		</p>
+		</footer>
+		<script>
+			const pexpert = document.getElementById("contact");
+			const confirm = document.getElementById("confirm");
+			function OpenOK() {
+			  console.log('OPEN SESAME!!!');
+			  confirm.open = true;
+			}
+			function CloseOK() {
+			  console.log('OPEN SESAME!!!');
+			  confirm.open = false;
+			}
+			function OpenDialog() {
+			  console.log('OPEN SESAME!!!');
+			  pexpert.open = true;
+			}
+			function CloseDialog() {
+			  console.log('KUR SUB!!!');
+			  pexpert.open = false;
+			}
+			async function PostFormContact(event)
+			{
+				event.preventDefault();
+				const cancelbtn = document.getElementById("cancelbtn");
+				const submitbtn = document.getElementById("submitbtn");
+				cancelbtn.disabled = true;
+				submitbtn.disabled = true;
+				try{				
+					const formData = new FormData(event.target);
+					const data = Object.fromEntries(formData);
+					
+					const response = await fetch("/api/submit", {
+						method: "POST",
+						headers: {
+							"Content-Type":	"application/json"
+						},
+						body: JSON.stringify(data)
+					});
+
+					const result = await response.json();
+
+					if (response.ok && result.status === "success") {
+							CloseDialog();
+							OpenOK();
+					} else {	
+						console.error("Submission failed:", result);
+					}
+				} catch (error) {
+					console.error(error);
+				} finally {
+					cancelbtn.disabled = false;
+					submitbtn.disabled = false;
+				}
+			}
+		</script>
+	</body>
+</html>

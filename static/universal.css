@@ -184,6 +184,7 @@ color: #BDBDBD;
 
 }
 
+
 .modal {
 	justify-content: center;
 	text-align:center;
@@ -209,4 +210,8 @@ color: #BDBDBD;
 }
 .container li{
 	margin:1%;
+}
+
+.ok{
+	margin-top: 30%;
 }
