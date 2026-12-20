@@ -59,7 +59,7 @@
 		</div>
 		<dialog class="modal" id="contact">
 			<div class = "popup"  >
-				<form>
+				<form id="pexpertForm" onsubmit="PostFormContact(event)">
 					<ul class="container">
 						<li>
 							<input type="text" placeholder="Your Name" name="owner_name" required>
@@ -90,6 +90,12 @@
 				</form>
 			</div>
 		</dialog>
+		<dialog class="modal" id="confirm">
+			<div class = "ok"  >
+				<p> Request was submitted successfully!! </p>
+				<button type="button" onclick="CloseOK()"  class="confirmbtn" >OK</button>
+			</div>
+		</dialog>
 		<footer>
 		<p>
 		SiteMap -- <a href="homepage.html">Home</a> - <a href="dogcare.html">Dog Care</a> - <a href="catcare.html">Cat Care</a> - <a href="fishcare.html">Fish Care</a>
@@ -97,9 +103,10 @@
 		</footer>
 		<script>
 			const pexpert = document.getElementById("contact");
+			function OpenOK() {
 			function CloseOK() {
 			  console.log('OPEN SESAME!!!');
-			  element.open = true;
+			  confirm.open = false;
 			}
 			function OpenDialog() {
 			  console.log('OPEN SESAME!!!');
@@ -107,7 +114,7 @@
 			}
 			function CloseDialog() {
 			  console.log('KUR SUB!!!');
-			  element.open = false;
+			  pexpert.open = false;
 			}
 		</script>
 	</body>
