@@ -27,7 +27,7 @@
 						<li><a href="https://ftlob.rescuegroups.org/">Bird Rescue</a></li>
 					</ul>
 				</li>
-				<li><button onclick="myFunction()" > Pexpert Contact</button></li>
+				<li><button onclick="OpenDialog()" > Pexpert Contact</button></li>
 			</ul>
 			<input type="text" placeholder="Search..">
 		</nav>
@@ -53,7 +53,7 @@
 			</ul>
 			<h4>We are also happy to help you navigate the adoption process! We will guide you through each step in the process from determining which type of pet is best suited for your family and home environment, to completing the necessary paperwork, to bringing your new loved one home. Please fill out our contact form to request a consultation. We will contact you within 48 hours to schedule a consultation. All fields are required.
 			</h4>
-			<button onclick="myFunction()" >Pexpert Contact Form</button>
+			<button onclick="OpenDialog()" >Pexpert Contact Form</button>
 			<img style="margin-top: 4%; width:40%; height:40%; justify-content: center;" src="images/picture3.jpg" alt="Five people sitting at a table within a conference room, while another presents."> 
 			<img style="width:40%; height:40%; justify-content: center;" src="images/picture4.jpg" alt="Two people sitting at a park bench, looking at a tablet while partially out of frame."> 
 		</div>
@@ -83,8 +83,8 @@
 							<input type="text" placeholder="Age of Pet" name="pet_age">
 						</li>
 						<li>
-							<button type="button" onclick="DialogFunc()"  class="cancelbtn" >Cancel</button>
-							<button type="button" onclick="DialogFunc()"  class="cancelbtn" >Submit</button>
+							<button type="button" onclick="CloseDialog()" class="cancelbtn" id="cancelbtn" >Cancel</button>
+							<button type="submit" class="submitbtn" id="submitbtn" >Submit</button>
 						</li>
 					</ul>
 				</form>
@@ -96,12 +96,16 @@
 		</p>
 		</footer>
 		<script>
-			const element = document.getElementById("contact");
-			function myFunction() {
+			const pexpert = document.getElementById("contact");
+			function CloseOK() {
 			  console.log('OPEN SESAME!!!');
 			  element.open = true;
 			}
-			function DialogFunc() {
+			function OpenDialog() {
+			  console.log('OPEN SESAME!!!');
+			  pexpert.open = true;
+			}
+			function CloseDialog() {
 			  console.log('KUR SUB!!!');
 			  element.open = false;
 			}
